@@ -1,8 +1,26 @@
-
 # 📝 Todo App
+
 A simple and responsive Todo application built using **React** and **Vite**. This project helps users manage their daily tasks efficiently by allowing them to add, complete, delete, and store tasks using the browser's Local Storage.
 
 ---
+
+## 🌐 Live Demo
+
+https://todo-app-2kvk.onrender.com
+
+---
+
+## 🚀 Features
+
+* ✅ Add new tasks
+* ✅ Delete tasks
+* ✅ Mark tasks as completed
+* ✅ Strike-through completed tasks
+* ✅ Press **Enter** to add a task
+* ✅ Empty input validation
+* ✅ Task Counter (Total, Completed, Pending)
+* ✅ Clear Completed Tasks
+* ✅ Local Storage support (tasks remain after page refresh)
 
 ## 🚀 Features
 
